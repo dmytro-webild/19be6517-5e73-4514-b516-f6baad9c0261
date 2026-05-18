@@ -69,7 +69,6 @@ export default function LandingPage() {
 
   <div id="features" data-section="features">
       <FeatureCardSix
-      animationType="slide-up"
       textboxLayout="default"
       useInvertedBackground={true}
       title="שירותי גז מקצועיים"

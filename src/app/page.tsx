@@ -39,6 +39,7 @@ export default function LandingPage() {
 
         <div id="hero" data-section="hero">
           <HeroPersonalLinks
+            background={{ variant: "plain" }}
             title="שירותי גז לכל תיקוני גז והתקנות גז - מתקין גז"
             linkCards={[
               { title: "חיוג מהיר", description: "053-770-7216", button: { text: "חייגו עכשיו", href: "tel:0537707216" }, icon: Phone },
@@ -50,6 +51,8 @@ export default function LandingPage() {
         <div id="about" data-section="about">
           <SplitAbout
             textboxLayout="split"
+            useInvertedBackground={false}
+            mediaAnimation="slide-up"
             title="מעל 20 שנות ניסיון – פותר כל בעיה!"
             description="השירות הכי מהיר שיש – מומחה לעבודה עם מסעדות, מוסדות והמגזר הפרטי. חוק הברזל שלי: לא תיקנתי? לא שילמתם!"
             bulletPoints={[
@@ -65,6 +68,8 @@ export default function LandingPage() {
         <div id="features" data-section="features">
           <FeatureCardNineteen
             textboxLayout="split"
+            useInvertedBackground={false}
+            description="מומחיות בתיקון, התקנה ותחזוקה של מערכות גז."
             title="שירותי גז לכל מטרה"
             features={[
                 { tag: "בטיחות", title: "כל סוגי מכשירי הגז", subtitle: "התקנות גז", description: "כל סוגי מכשירי הגז מטופלים במקצועיות." },
@@ -75,6 +80,8 @@ export default function LandingPage() {
 
         <div id="contact" data-section="contact">
           <ContactCTA
+            background={{ variant: "plain" }}
+            useInvertedBackground={false}
             tag="צרו קשר"
             title="זקוקים לטכנאי גז מוסמך?"
             description="השירות המהיר והבטוח ביותר באזור. התקשרו או שלחו הודעה בכל עת."

@@ -42,8 +42,8 @@ export default function LandingPage() {
             background={{ variant: "plain" }}
             title="שירותי גז לכל תיקוני גז והתקנות גז - מתקין גז"
             linkCards={[
-              { title: "חיוג מהיר", description: "053-770-7216", button: { text: "חייגו עכשיו", href: "tel:0537707216" }, icon: Phone },
-              { title: "וואטסאפ", description: "זמין לכל שאלה", button: { text: "שלחו הודעה", href: "https://wa.me/972537707216" }, icon: MessageCircle }
+              { title: "חיוג מהיר", description: "053-770-7216", button: { text: "חייגו עכשיו", href: "tel:0537707216" }, icon: Phone, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D9aBjeT4wtoteawQdxkJGNuudz/uploaded-1779631807455-cxkw4nm2.jpg" },
+              { title: "וואטסאפ", description: "זמין לכל שאלה", button: { text: "שלחו הודעה", href: "https://wa.me/972537707216" }, icon: MessageCircle, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D9aBjeT4wtoteawQdxkJGNuudz/uploaded-1779631807455-gc9lwbci.jpg" }
             ]}
           />
         </div>
@@ -60,7 +60,7 @@ export default function LandingPage() {
               { title: "אחריות מקיפה", description: "אחריות 20 שנה על כל עבודה – אף אחד לא נותן לכם את זה, אני כן!" },
               { title: "עלות ביקור", description: "עלות מינימום לביקור טכנאי: 300 ש" + "ח לפני מע" + "מ" }
             ]}
-            imageSrc="https://img.b2bpic.net/free-photo/plumber-working-with-gas-pipe_23-2148773460.jpg"
+            imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D9aBjeT4wtoteawQdxkJGNuudz/uploaded-1779631807455-tk52vt9m.jpg"
             imageAlt="מתקין גז מקצועי"
           />
         </div>
@@ -72,8 +72,8 @@ export default function LandingPage() {
             description="מומחיות בתיקון, התקנה ותחזוקה של מערכות גז."
             title="שירותי גז לכל מטרה"
             features={[
-                { tag: "בטיחות", title: "כל סוגי מכשירי הגז", subtitle: "התקנות גז", description: "כל סוגי מכשירי הגז מטופלים במקצועיות." },
-                { tag: "תעשייה", title: "פתרונות לעסקים", subtitle: "מסעדות ומוסדות", description: "ניסיון רב בעבודה עם המגזר העסקי." }
+                { tag: "בטיחות", title: "כל סוגי מכשירי הגז", subtitle: "התקנות גז", description: "כל סוגי מכשירי הגז מטופלים במקצועיות.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D9aBjeT4wtoteawQdxkJGNuudz/uploaded-1779631807455-cxkw4nm2.jpg" },
+                { tag: "תעשייה", title: "פתרונות לעסקים", subtitle: "מסעדות ומוסדות", description: "ניסיון רב בעבודה עם המגזר העסקי.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3D9aBjeT4wtoteawQdxkJGNuudz/uploaded-1779631807455-gc9lwbci.jpg" }
             ]}
           />
         </div>

@@ -2,6 +2,7 @@
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
+import { Wrench, ShieldCheck, PhoneCall } from "lucide-react";
 import ContactSplitForm from '@/components/sections/contact/ContactSplitForm';
 import FeatureCardSix from '@/components/sections/feature/FeatureCardSix';
 import FooterLogoReveal from '@/components/sections/footer/FooterLogoReveal';
@@ -24,85 +25,86 @@ export default function LandingPage() {
         headingFontWeight="semibold"
     >
       <ReactLenis root>
-  <div id="nav" data-section="nav">
-      <NavbarStyleFullscreen
-      navItems={[
-        { name: "ראשי", id: "hero" },
-        { name: "אודות", id: "about" },
-        { name: "שירותים", id: "features" },
-        { name: "צרו קשר", id: "contact" },
-      ]}
-      brandName="רונן - שירותי גז"
-    />
-  </div>
+        <div id="nav" data-section="nav">
+          <NavbarStyleFullscreen
+            navItems={[
+              { name: "ראשי", id: "hero" },
+              { name: "אודות", id: "about" },
+              { name: "שירותים", id: "features" },
+              { name: "צרו קשר", id: "contact" },
+            ]}
+            brandName="רונן - שירותי גז"
+          />
+        </div>
 
-  <div id="hero" data-section="hero">
-      <HeroBillboardScroll
-      background={{ variant: "plain" }}
-      title="רונן - שירותי גז, תיקונים והתקנות"
-      description="מתקין גז מוסמך המעניק שירותים מקצועיים, אמינים ובטיחותיים. מומחה להתקנות, תיקון תקלות והעברת נקודות גז בסטנדרט הגבוה ביותר."
-      buttons={[
-        { text: "ליצירת קשר עם רונן", href: "#contact" },
-        { text: "לייעוץ מקצועי: 053-770-7216", href: "tel:0537707216" },
-      ]}
-      imageSrc="http://img.b2bpic.net/free-photo/front-view-worker-uniform-with-face-mask-protective-glasses_23-2148773460.jpg"
-      imageAlt="licensed gas technician performing work"
-    />
-  </div>
+        <div id="hero" data-section="hero">
+          <HeroBillboardScroll
+            background={{ variant: "plain" }}
+            title="רונן - שירותי גז מוסמכים"
+            description="טכנאי גז מוסמך ומקצועי המעניק שירות אמין, יסודי ובטוח לכל צרכי הגז בבית ובעסק."
+            buttons={[
+              { text: "ליצירת קשר", href: "#contact" },
+              { text: "חיוג מהיר: 053-770-7216", href: "tel:0537707216" },
+            ]}
+            imageSrc="https://img.b2bpic.net/free-photo/front-view-worker-uniform-with-protective-glasses_23-2148773460.jpg"
+            imageAlt="licensed gas technician"
+          />
+        </div>
 
-  <div id="about" data-section="about">
-      <SplitAbout
-      textboxLayout="split"
-      useInvertedBackground={false}
-      title="התחייבות למקצועיות ובטיחות"
-      description="בתור מתקין גז מוסמך, אני מביא עמי ניסיון רב, דיוק וגישה שירותית לכל פרויקט. אני מקפיד על עבודה לפי התקן המחמיר ביותר כדי להבטיח שקט נפשי מלא בביתכם או בעסק שלכם."
-      bulletPoints={[
-        { title: "טכנאי מוסמך", description: "רישיון מלא לביצוע כל עבודות הגז בתקן הישראלי." },
-        { title: "אמינות ומקצועיות", description: "מתן מענה מדויק לכל צורך מקצועי בבית ובמרחב העסקי." },
-        { title: "בטיחות מעל הכל", description: "עבודה קפדנית, יסודית ואחראית בכל התקנה או תיקון." },
-      ]}
-      imageSrc="http://img.b2bpic.net/free-photo/pleased-young-male-builder-wearing-uniform-safety-helmet-showing-handshakes-gesture-purple_141793-74804.jpg"
-      imageAlt="professional gas technician"
-      mediaAnimation="opacity"
-    />
-  </div>
+        <div id="about" data-section="about">
+          <SplitAbout
+            textboxLayout="split"
+            useInvertedBackground={false}
+            tag="אודותי"
+            tagIcon={ShieldCheck}
+            title="מקצוענות ללא פשרות"
+            description="עם ניסיון עשיר בתחום הגז, אני מתחייב לסטנדרט עבודה גבוה ביותר. כל התקנה, תיקון או הזזה מתבצעים על פי תקני הבטיחות המחמירים, כדי להבטיח את השקט הנפשי שלך."
+            bulletPoints={[
+              { title: "טכנאי מוסמך", description: "רישיון מורשה לביצוע כל עבודות הגז בתקן הישראלי.", icon: Wrench },
+              { title: "שירות אמין", description: "יחס אישי, זמינות ומענה מקצועי לכל לקוח.", icon: PhoneCall },
+              { title: "בטיחות מעל הכל", description: "ביצוע עבודה יסודית ללא קיצורי דרך.", icon: ShieldCheck },
+            ]}
+            imageSrc="https://img.b2bpic.net/free-photo/pleased-young-male-builder-uniform_141793-74804.jpg"
+            imageAlt="professional gas technician"
+          />
+        </div>
 
-  <div id="features" data-section="features">
-      <FeatureCardSix
-      textboxLayout="default"
-      useInvertedBackground={true}
-      title="שירותי גז מקצועיים"
-      description="פתרונות איכותיים לכל מערכות הגז"
-      features={[
-        { title: "התקנת מערכות גז", description: "תכנון והתקנת צנרת ומערכות גז לבתים ולעסקים על פי התקנים העדכניים.", imageSrc: "http://img.b2bpic.net/free-photo/steel-pipelines-cables-plant_1359-134.jpg" },
-        { title: "חיבור וניתוק כיריים", description: "ביצוע חיבורים מקצועיים לכיריים וכיריים אינדוקציה בבטיחות מלאה.", imageSrc: "http://img.b2bpic.net/free-photo/small-metal-pan-stove-kitchen_181624-32688.jpg" },
-        { title: "הזזת נקודות גז", description: "שירות מקצועי לשינוי מיקום נקודות גז קימות במטבח ובמרפסת.", imageSrc: "http://img.b2bpic.net/free-photo/male-hands-with-wrench-turning-off-valves_169016-53780.jpg" },
-      ]}
-    />
-  </div>
+        <div id="features" data-section="features">
+          <FeatureCardSix
+            textboxLayout="default"
+            useInvertedBackground={true}
+            title="השירותים המקצועיים שלי"
+            description="פתרונות גז מתקדמים לכל סוגי המערכות"
+            features={[
+              { title: "התקנת מערכות גז", description: "תכנון והתקנה מוקפדת של קווי גז לבתים פרטיים ועסקים.", imageSrc: "https://img.b2bpic.net/free-photo/steel-pipelines-cables-plant_1359-134.jpg" },
+              { title: "חיבור כיריים", description: "חיבור מקצועי ובטוח לכיריים וכיריים אינדוקציה.", imageSrc: "https://img.b2bpic.net/free-photo/small-metal-pan-stove-kitchen_181624-32688.jpg" },
+              { title: "הזזת נקודות גז", description: "שירות אמין להעברת נקודות גז במיקום חדש ללא דליפות.", imageSrc: "https://img.b2bpic.net/free-photo/male-hands-with-wrench-turning-off-valves_169016-53780.jpg" },
+            ]}
+          />
+        </div>
 
-  <div id="contact" data-section="contact">
-      <ContactSplitForm
-      useInvertedBackground={false}
-      title="ליצירת קשר עם רונן"
-      description="ניתן להשאיר פנייה ואחזור אליכם בהקדם לתיאום שירות מקצועי."
-      inputs={[
-        { name: "name", type: "text", placeholder: "שם מלא", required: true },
-        { name: "phone", type: "tel", placeholder: "מספר טלפון", required: true },
-      ]}
-      textarea={{ name: "message", placeholder: "תאר בקצרה את הצורך שלך (התקנה/תיקון/הזזה)", rows: 4 }}
-      buttonText="שלח פנייה"
-      imageSrc="http://img.b2bpic.net/free-photo/confident-caucasian-adult-builder-man-uniform-writes-clipboard-with-pencil-orange_141793-69350.jpg"
-    />
-  </div>
+        <div id="contact" data-section="contact">
+          <ContactSplitForm
+            useInvertedBackground={false}
+            title="צרו קשר עם רונן"
+            description="זמין לכל שאלה, התייעצות או הזמנת שירות. השאירו פרטים ואחזור אליכם בהקדם."
+            inputs={[
+              { name: "name", type: "text", placeholder: "שם מלא", required: true },
+              { name: "phone", type: "tel", placeholder: "מספר טלפון", required: true },
+            ]}
+            textarea={{ name: "message", placeholder: "תיאור השירות הדרוש (התקנה/תיקון/אחר)", rows: 4 }}
+            buttonText="שלח הודעה"
+            imageSrc="https://img.b2bpic.net/free-photo/confident-builder-man-writes-clipboard_141793-69350.jpg"
+          />
+        </div>
 
-  <div id="footer" data-section="footer">
-      <FooterLogoReveal
-      logoText="רונן - מתקין גז מוסמך"
-      leftLink={{ text: "053-770-7216", href: "tel:0537707216" }}
-      rightLink={{ text: "רונן שירותי גז", href: "#" }}
-    />
-  </div>
+        <div id="footer" data-section="footer">
+          <FooterLogoReveal
+            logoText="רונן - שירותי גז"
+            leftLink={{ text: "053-770-7216", href: "tel:0537707216" }}
+            rightLink={{ text: "רונן שירותי גז", href: "#" }}
+          />
+        </div>
       </ReactLenis>
     </ThemeProvider>
   );

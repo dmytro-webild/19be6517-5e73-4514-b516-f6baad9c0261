@@ -2,11 +2,11 @@
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
-import { Wrench, ShieldCheck, PhoneCall, MessageCircle } from "lucide-react";
+import { Phone, MessageCircle, AlertTriangle, BadgeCheck, Wrench } from "lucide-react";
 import ContactCTA from '@/components/sections/contact/ContactCTA';
-import FeatureCardSix from '@/components/sections/feature/FeatureCardSix';
-import FooterBaseReveal from '@/components/sections/footer/FooterBaseReveal';
-import HeroBillboardScroll from '@/components/sections/hero/HeroBillboardScroll';
+import FeatureCardNineteen from '@/components/sections/feature/FeatureCardNineteen';
+import FooterBase from '@/components/sections/footer/FooterBase';
+import HeroPersonalLinks from '@/components/sections/hero/HeroPersonalLinks';
 import NavbarStyleFullscreen from '@/components/navbar/NavbarStyleFullscreen/NavbarStyleFullscreen';
 import SplitAbout from '@/components/sections/about/SplitAbout';
 
@@ -14,15 +14,15 @@ export default function LandingPage() {
   return (
     <ThemeProvider
         defaultButtonVariant="hover-magnetic"
-        defaultTextAnimation="entrance-slide"
-        borderRadius="soft"
+        defaultTextAnimation="reveal-blur"
+        borderRadius="pill"
         contentWidth="medium"
-        sizing="mediumLargeSizeLargeTitles"
+        sizing="largeSizeMediumTitles"
         background="none"
-        cardStyle="outline"
-        primaryButtonStyle="flat"
+        cardStyle="glass-elevated"
+        primaryButtonStyle="primary-glow"
         secondaryButtonStyle="solid"
-        headingFontWeight="semibold"
+        headingFontWeight="bold"
     >
       <ReactLenis root>
         <div id="nav" data-section="nav">
@@ -33,54 +33,42 @@ export default function LandingPage() {
               { name: "שירותים", id: "features" },
               { name: "צרו קשר", id: "contact" },
             ]}
-            brandName="רונן - שירותי גז"
+            brandName="מתקין גז"
           />
         </div>
 
         <div id="hero" data-section="hero">
-          <HeroBillboardScroll
-            background={{ variant: "plain" }}
-            title="רונן - שירותי גז מוסמכים"
-            description="טכנאי גז מוסמך ומקצועי המעניק שירות אמין, יסודי ובטוח לכל צרכי הגז בבית ובעסק."
-            buttons={[
-              { text: "ליצירת קשר", href: "#contact" },
-              { text: "חיוג מהיר: 053-770-7216", href: "tel:0537707216" },
+          <HeroPersonalLinks
+            title="שירותי גז לכל תיקוני גז והתקנות גז - מתקין גז"
+            linkCards={[
+              { title: "חיוג מהיר", description: "053-770-7216", button: { text: "חייגו עכשיו", href: "tel:0537707216" }, icon: Phone },
+              { title: "וואטסאפ", description: "זמין לכל שאלה", button: { text: "שלחו הודעה", href: "https://wa.me/972537707216" }, icon: MessageCircle }
             ]}
-            imageSrc="https://img.b2bpic.net/free-photo/front-view-worker-uniform-with-protective-glasses_23-2148773460.jpg"
-            imageAlt="licensed gas technician"
-            className="rounded-none object-cover"
           />
         </div>
 
         <div id="about" data-section="about">
           <SplitAbout
             textboxLayout="split"
-            useInvertedBackground={false}
-            tag="אודותי"
-            tagIcon={ShieldCheck}
-            title="מקצוענות ללא פשרות"
-            description="עם ניסיון עשיר בתחום הגז, אני מתחייב לסטנדרט עבודה גבוה ביותר. כל התקנה, תיקון או הזזה מתבצעים על פי תקני הבטיחות המחמירים, כדי להבטיח את השקט הנפשי שלך."
+            title="מעל 20 שנות ניסיון – פותר כל בעיה!"
+            description="השירות הכי מהיר שיש – מומחה לעבודה עם מסעדות, מוסדות והמגזר הפרטי. חוק הברזל שלי: לא תיקנתי? לא שילמתם!"
             bulletPoints={[
-              { title: "טכנאי מוסמך", description: "רישיון מורשה לביצוע כל עבודות הגז בתקן הישראלי.", icon: Wrench },
-              { title: "שירות אמין", description: "יחס אישי, זמינות ומענה מקצועי לכל לקוח.", icon: PhoneCall },
-              { title: "בטיחות מעל הכל", description: "ביצוע עבודה יסודית ללא קיצורי דרך.", icon: ShieldCheck },
+              { title: "מקצועיות, אדיבות ואחריות", description: "שירות ללא תחרות בכל עבודה." },
+              { title: "אחריות מקיפה", description: "אחריות 20 שנה על כל עבודה – אף אחד לא נותן לכם את זה, אני כן!" },
+              { title: "עלות ביקור", description: "עלות מינימום לביקור טכנאי: 300 ש"ח לפני מע"מ" }
             ]}
-            imageSrc="https://img.b2bpic.net/free-photo/pleased-young-male-builder-uniform_141793-74804.jpg"
-            imageAlt="professional gas technician"
-            className="rounded-none object-cover"
+            imageSrc="https://img.b2bpic.net/free-photo/plumber-working-with-gas-pipe_23-2148773460.jpg"
+            imageAlt="מתקין גז מקצועי"
           />
         </div>
 
         <div id="features" data-section="features">
-          <FeatureCardSix
-            textboxLayout="default"
-            useInvertedBackground={true}
-            title="השירותים המקצועיים שלי"
-            description="פתרונות גז מתקדמים לכל סוגי המערכות"
+          <FeatureCardNineteen
+            textboxLayout="split"
+            title="שירותי גז לכל מטרה"
             features={[
-              { title: "התקנת מערכות גז", description: "תכנון והתקנה מוקפדת של קווי גז לבתים פרטיים ועסקים.", imageSrc: "https://img.b2bpic.net/free-photo/steel-pipelines-cables-plant_1359-134.jpg" },
-              { title: "חיבור כיריים", description: "חיבור מקצועי ובטוח לכיריים וכיריים אינדוקציה.", imageSrc: "https://img.b2bpic.net/free-photo/small-metal-pan-stove-kitchen_181624-32688.jpg" },
-              { title: "הזזת נקודות גז", description: "שירות אמין להעברת נקודות גז במיקום חדש ללא דליפות.", imageSrc: "https://img.b2bpic.net/free-photo/male-hands-with-wrench-turning-off-valves_169016-53780.jpg" },
+                { tag: "בטיחות", title: "כל סוגי מכשירי הגז", subtitle: "התקנות גז", description: "כל סוגי מכשירי הגז מטופלים במקצועיות." },
+                { tag: "תעשייה", title: "פתרונות לעסקים", subtitle: "מסעדות ומוסדות", description: "ניסיון רב בעבודה עם המגזר העסקי." }
             ]}
           />
         </div>
@@ -88,30 +76,19 @@ export default function LandingPage() {
         <div id="contact" data-section="contact">
           <ContactCTA
             tag="צרו קשר"
-            tagIcon={MessageCircle}
-            title="זקוק לשירות גז?"
-            description="אני זמין לכל פנייה, שאלה או קריאת שירות דחופה. ניתן ליצור קשר ישירות בטלפון או דרך הווטסאפ."
+            title="זקוקים לטכנאי גז מוסמך?"
+            description="השירות המהיר והבטוח ביותר באזור. התקשרו או שלחו הודעה בכל עת."
             buttons={[
-              { text: "חיוג מהיר", href: "tel:0537707216" },
-              { text: "שלחו הודעת ווטסאפ", href: "https://wa.me/972537707216" }
+              { text: "חיוג מהיר ל-053-770-7216", href: "tel:0537707216" },
+              { text: "וואטסאפ", href: "https://wa.me/972537707216" }
             ]}
-            background={{ variant: "plain" }}
-            useInvertedBackground={false}
           />
         </div>
 
         <div id="footer" data-section="footer">
-          <FooterBaseReveal
-            logoText="רונן - שירותי גז"
-            columns={[
-              { 
-                title: "פרטי התקשרות", 
-                items: [ 
-                  { label: "טלפון: 053-770-7216", href: "tel:0537707216" },
-                  { label: "שלחו ווטסאפ", href: "https://wa.me/972537707216" }
-                ]
-              }
-            ]}
+          <FooterBase
+            logoText="מתקין גז - 053-770-7216"
+            columns={[{ title: "ניווט", items: [{ label: "ראשי", href: "#hero" }, { label: "צרו קשר", href: "#contact" }] }]}
           />
         </div>
       </ReactLenis>

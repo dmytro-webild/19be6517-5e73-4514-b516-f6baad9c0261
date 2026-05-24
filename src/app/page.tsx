@@ -2,7 +2,7 @@
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
-import { Phone, MessageCircle, AlertTriangle, BadgeCheck, Wrench } from "lucide-react";
+import { Phone, MessageCircle } from "lucide-react";
 import ContactCTA from '@/components/sections/contact/ContactCTA';
 import FeatureCardNineteen from '@/components/sections/feature/FeatureCardNineteen';
 import FooterBase from '@/components/sections/footer/FooterBase';
@@ -17,7 +17,7 @@ export default function LandingPage() {
         defaultTextAnimation="reveal-blur"
         borderRadius="pill"
         contentWidth="medium"
-        sizing="largeSizeMediumTitles"
+        sizing="mediumSizeLargeTitles"
         background="none"
         cardStyle="glass-elevated"
         primaryButtonStyle="primary-glow"

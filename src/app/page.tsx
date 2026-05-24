@@ -55,7 +55,7 @@ export default function LandingPage() {
             bulletPoints={[
               { title: "מקצועיות, אדיבות ואחריות", description: "שירות ללא תחרות בכל עבודה." },
               { title: "אחריות מקיפה", description: "אחריות 20 שנה על כל עבודה – אף אחד לא נותן לכם את זה, אני כן!" },
-              { title: "עלות ביקור", description: "עלות מינימום לביקור טכנאי: 300 ש"ח לפני מע"מ" }
+              { title: "עלות ביקור", description: "עלות מינימום לביקור טכנאי: 300 ש" + "ח לפני מע" + "מ" }
             ]}
             imageSrc="https://img.b2bpic.net/free-photo/plumber-working-with-gas-pipe_23-2148773460.jpg"
             imageAlt="מתקין גז מקצועי"

@@ -48,6 +48,7 @@ export default function LandingPage() {
             ]}
             imageSrc="https://img.b2bpic.net/free-photo/front-view-worker-uniform-with-protective-glasses_23-2148773460.jpg"
             imageAlt="licensed gas technician"
+            imageClassName="rounded-none object-cover"
           />
         </div>
 
@@ -66,6 +67,7 @@ export default function LandingPage() {
             ]}
             imageSrc="https://img.b2bpic.net/free-photo/pleased-young-male-builder-uniform_141793-74804.jpg"
             imageAlt="professional gas technician"
+            imageClassName="rounded-none object-cover"
           />
         </div>
 
@@ -75,6 +77,7 @@ export default function LandingPage() {
             useInvertedBackground={true}
             title="השירותים המקצועיים שלי"
             description="פתרונות גז מתקדמים לכל סוגי המערכות"
+            imageClassName="rounded-none object-cover"
             features={[
               { title: "התקנת מערכות גז", description: "תכנון והתקנה מוקפדת של קווי גז לבתים פרטיים ועסקים.", imageSrc: "https://img.b2bpic.net/free-photo/steel-pipelines-cables-plant_1359-134.jpg" },
               { title: "חיבור כיריים", description: "חיבור מקצועי ובטוח לכיריים וכיריים אינדוקציה.", imageSrc: "https://img.b2bpic.net/free-photo/small-metal-pan-stove-kitchen_181624-32688.jpg" },
@@ -95,6 +98,7 @@ export default function LandingPage() {
             textarea={{ name: "message", placeholder: "תיאור השירות הדרוש (התקנה/תיקון/אחר)", rows: 4 }}
             buttonText="שלח הודעה"
             imageSrc="https://img.b2bpic.net/free-photo/confident-builder-man-writes-clipboard_141793-69350.jpg"
+            mediaClassName="rounded-none object-cover"
           />
         </div>
 

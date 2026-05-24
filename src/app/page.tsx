@@ -2,10 +2,10 @@
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
-import { Wrench, ShieldCheck, PhoneCall } from "lucide-react";
-import ContactSplitForm from '@/components/sections/contact/ContactSplitForm';
+import { Wrench, ShieldCheck, PhoneCall, MessageCircle } from "lucide-react";
+import ContactCTA from '@/components/sections/contact/ContactCTA';
 import FeatureCardSix from '@/components/sections/feature/FeatureCardSix';
-import FooterLogoReveal from '@/components/sections/footer/FooterLogoReveal';
+import FooterBaseReveal from '@/components/sections/footer/FooterBaseReveal';
 import HeroBillboardScroll from '@/components/sections/hero/HeroBillboardScroll';
 import NavbarStyleFullscreen from '@/components/navbar/NavbarStyleFullscreen/NavbarStyleFullscreen';
 import SplitAbout from '@/components/sections/about/SplitAbout';
@@ -87,26 +87,30 @@ export default function LandingPage() {
         </div>
 
         <div id="contact" data-section="contact">
-          <ContactSplitForm
-            useInvertedBackground={false}
-            title="צרו קשר עם רונן"
-            description="זמין לכל שאלה, התייעצות או הזמנת שירות. השאירו פרטים ואחזור אליכם בהקדם."
-            inputs={[
-              { name: "name", type: "text", placeholder: "שם מלא", required: true },
-              { name: "phone", type: "tel", placeholder: "מספר טלפון", required: true },
+          <ContactCTA
+            tag="צרו קשר"
+            tagIcon={MessageCircle}
+            title="זקוק לשירות גז?"
+            description="אני זמין לכל פנייה, שאלה או קריאת שירות דחופה. ניתן ליצור קשר ישירות בטלפון או דרך הווטסאפ."
+            buttons={[
+              { text: "חיוג מהיר", href: "tel:0537707216" },
+              { text: "שלחו הודעת ווטסאפ", href: "https://wa.me/972537707216" }
             ]}
-            textarea={{ name: "message", placeholder: "תיאור השירות הדרוש (התקנה/תיקון/אחר)", rows: 4 }}
-            buttonText="שלח הודעה"
-            imageSrc="https://img.b2bpic.net/free-photo/confident-builder-man-writes-clipboard_141793-69350.jpg"
-            mediaClassName="rounded-none object-cover"
           />
         </div>
 
         <div id="footer" data-section="footer">
-          <FooterLogoReveal
+          <FooterBaseReveal
             logoText="רונן - שירותי גז"
-            leftLink={{ text: "053-770-7216", href: "tel:0537707216" }}
-            rightLink={{ text: "רונן שירותי גז", href: "#" }}
+            columns={[
+              { 
+                title: "פרטי התקשרות", 
+                items: [ 
+                  { label: "טלפון: 053-770-7216", href: "tel:0537707216" },
+                  { label: "שלחו ווטסאפ", href: "https://wa.me/972537707216" }
+                ]
+              }
+            ]}
           />
         </div>
       </ReactLenis>
